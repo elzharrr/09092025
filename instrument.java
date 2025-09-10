@@ -1,12 +1,34 @@
 package Bu_Pasha;
 
 public class instrument {
-    String nama;
-    double harga;
+    private String nama;
+    private double harga;
 
-    public instrument(String name, double harga) { //constructor
-        this.nama = nama;
-        this.harga = harga;
+    public instrument() { //constructor
+        nama = "Gitar";
+        harga = 3000;
+    }
+
+    //constracktor parameter
+    public instrument(String n, double h) {
+        nama = n;
+        harga = h;
+    }
+
+    //getter
+    public String getNama(){
+        return nama;
+    }
+    public double getHarga(){
+        return harga;
+    }
+
+    //setter
+    public void setNama(String n){
+        nama = n;
+    }
+    public void setHarga(double h){
+        harga = h;
     }
 
     public void display(){

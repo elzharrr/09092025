@@ -8,5 +8,10 @@ public class instrumentTest {
       ukulele.display();
       instrument seruling = new instrument("seruling ", 35.00);
       seruling.display();
+
+      instrument piano = new instrument();
+      piano.setNama("piano");
+      piano.setHarga(200);
+      piano.display();
     }
 }
